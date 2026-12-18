@@ -1,0 +1,570 @@
+<!DOCTYPE qgis_style>
+<qgis_style version="2">
+  <symbols>
+    <symbol alpha="1" name="Границы автономных округов_100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.5;0.6;1.5;0.6;0.3;0.6" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.3" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы автономных округов_25к-50к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2;0.8;2;0.9;0.2;0.9" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы государственные_100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="230,115,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="3" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.8;1.5" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.45" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_100к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="1.8,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_100к@4" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="circle" />
+              <Option name="offset" type="QString" value="2.55,0" />
+              <Option name="size" type="QString" value="0.7" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы государственные_25к-50к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="230,115,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="3" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2.4;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.6" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_25к-50к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_25к-50к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="2.4,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственные_25к-50к@4" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="circle" />
+              <Option name="offset" type="QString" value="3.4,0" />
+              <Option name="size" type="QString" value="0.9" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы государственных заповедников_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2;0.8;2;0.9;0.2;0.9" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.15" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="6" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственных заповедников_25к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0.5" />
+              <Option name="size" type="QString" value="0.5" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="6" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы государственных заповедников_25к-100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="3,-0.5" />
+              <Option name="size" type="QString" value="0.5" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы краёв и областей_100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.5;0.6;0.1;0.4;0.1;0.6" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.35" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы краёв и областей_25к-50к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2;0.8;0.1;0.6;0.1;0.8" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.45" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы полярных владений_100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.8;1.5" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.45" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="255,255,255,255" />
+          <Option name="customdash" type="QString" value="1.8;1.5" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.2" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_100к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="1.8,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_100к@4" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,255,255,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="circle" />
+              <Option name="offset" type="QString" value="2.55,0" />
+              <Option name="size" type="QString" value="0.7" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы полярных владений_25к-50к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2.4;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.6" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="255,255,255,255" />
+          <Option name="customdash" type="QString" value="2.4;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.3" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_25к-50к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_25к-50к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="2.4,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="4.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы полярных владений_25к-50к@4" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,255,255,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="circle" />
+              <Option name="offset" type="QString" value="3.4,0" />
+              <Option name="size" type="QString" value="0.9" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы республик_100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.8;0.6" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="2.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы республик_100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="2.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы республик_100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="1.8,0" />
+              <Option name="size" type="QString" value="1.2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Границы республик_25к-50к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="2.4;0.8" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.2" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы республик_25к-50к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.2" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Границы республик_25к-50к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="2.4,0" />
+              <Option name="size" type="QString" value="1.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+</qgis_style>

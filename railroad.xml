@@ -1,0 +1,638 @@
+<!DOCTYPE qgis_style>
+<qgis_style version="2">
+  <symbols>
+    <symbol alpha="1" name="ЖД двухпутные_25к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД двухпутные_25к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД двухпутные_25к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0.8,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД двухпутные_50к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД двухпутные_50к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД двухпутные_50к-100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0.8,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД монорельсовые_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.3" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="15" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД монорельсовые_25к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SvgMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="name" type="QString" value="base64:PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iCiAgIHhtbG5zOmNjPSJodHRwOi8vY3JlYXRpdmVjb21tb25zLm9yZy9ucyMiCiAgIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyIKICAgeG1sbnM6c3ZnPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogICB2ZXJzaW9uPSIxLjEiCiAgIHdpZHRoPSI1LjMxNDk2MDUiCiAgIGhlaWdodD0iNS4zMTQ5NjA1IgogICBpZD0ic3ZnMiI+CiAgPGRlZnMKICAgICBpZD0iZGVmczQiIC8+CiAgPG1ldGFkYXRhCiAgICAgaWQ9Im1ldGFkYXRhNyI+CiAgICA8cmRmOlJERj4KICAgICAgPGNjOldvcmsKICAgICAgICAgcmRmOmFib3V0PSIiPgogICAgICAgIDxkYzpmb3JtYXQ+aW1hZ2Uvc3ZnK3htbDwvZGM6Zm9ybWF0PgogICAgICAgIDxkYzp0eXBlCiAgICAgICAgICAgcmRmOnJlc291cmNlPSJodHRwOi8vcHVybC5vcmcvZGMvZGNtaXR5cGUvU3RpbGxJbWFnZSIgLz4KICAgICAgICA8ZGM6dGl0bGU+PC9kYzp0aXRsZT4KICAgICAgPC9jYzpXb3JrPgogICAgPC9yZGY6UkRGPgogIDwvbWV0YWRhdGE+CiAgPGcKICAgICB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC0xMDQ3LjA0NzIpIgogICAgIGlkPSJsYXllcjEiPgogICAgPHBhdGgKICAgICAgIGQ9Im0gMi42NTc0ODAyLDEwNTIuMDg3MyAxLjQ2NjE5NjEsLTIuMzgyNiAtMS40NjYxOTYxLC0yLjM4MjYgLTEuNDY2MTk2LDIuMzgyNiB6IgogICAgICAgaWQ9InBhdGgyOTg3IgogICAgICAgc3R5bGU9ImZpbGw6bm9uZTtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MC41NDk4MjM1MjtzdHJva2UtbGluZWNhcDpyb3VuZDtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6NDtzdHJva2Utb3BhY2l0eToxO3N0cm9rZS1kYXNoYXJyYXk6bm9uZSIgLz4KICA8L2c+Cjwvc3ZnPgo=" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1.5" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД однопутные_25к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД однопутные_25к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД однопутные_50к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="square" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД однопутные_50к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД подвесные_25к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="miter" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.15" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.8;3" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="vertex" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД подвесные_25к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="0,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="circle" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="0.6" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД подвесные_50к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.15" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="1.8;3" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД разобранные_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="255,255,255,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="2" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД разобранные_25к-100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="45" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="0.5" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД трёхпутные_25к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_25к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_25к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0.8,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="40" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_25к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="1.6,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД трёхпутные_50к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_50к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_50к-100к@2" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0.8,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="30" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД трёхпутные_50к-100к@3" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="1.6,0" />
+              <Option name="size" type="QString" value="2" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД узкоколейные_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.3" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД узкоколейные_25к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="1" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД узкоколейные, строящиеся_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;1" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.3" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="6" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@ЖД узкоколейные, строящиеся_25к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="2.5,0" />
+              <Option name="size" type="QString" value="1" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД ширококолейные_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="ЖД ширококолейные, строящиеся_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;1" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.5" />
+        </Option>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Трамвайные пути_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.15" />
+        </Option>
+      </layer>
+      <layer class="MarkerLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="interval" type="QString" value="3.4" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="placement" type="QString" value="interval" />
+          <Option name="rotate" type="QString" value="1" />
+        </Option>
+        <symbol alpha="1" name="@Трамвайные пути_25к-100к@1" outputUnit="MM" type="marker">
+          <layer class="SimpleMarker" locked="0" pass="0" enabled="1">
+            <Option type="Map">
+              <Option name="angle" type="QString" value="0" />
+              <Option name="color" type="QString" value="255,0,0,255" />
+              <Option name="outline_color" type="QString" value="0,0,0,255" />
+              <Option name="name" type="QString" value="line" />
+              <Option name="offset" type="QString" value="0,0" />
+              <Option name="size" type="QString" value="0.8" />
+            </Option>
+          </layer>
+        </symbol>
+      </layer>
+    </symbol>
+    <symbol alpha="1" name="Фуникулёры_25к-100к" outputUnit="MM" type="line">
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="0,0,0,255" />
+          <Option name="customdash" type="QString" value="5;2" />
+          <Option name="joinstyle" type="QString" value="round" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="0" />
+          <Option name="width" type="QString" value="0.4" />
+        </Option>
+      </layer>
+      <layer class="SimpleLine" locked="0" pass="0" enabled="1">
+        <Option type="Map">
+          <Option name="capstyle" type="QString" value="flat" />
+          <Option name="color" type="QString" value="255,255,255,255" />
+          <Option name="customdash" type="QString" value="1;1" />
+          <Option name="joinstyle" type="QString" value="bevel" />
+          <Option name="offset" type="QString" value="0" />
+          <Option name="penstyle" type="QString" value="solid" />
+          <Option name="use_custom_dash" type="QString" value="1" />
+          <Option name="width" type="QString" value="0.25" />
+        </Option>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+</qgis_style>
